@@ -1,0 +1,85 @@
+{
+  "name": "Campus PBYH029A",
+  "origin": "Campus_PBYH029A_Hospital.xlsx",
+  "equipment": [
+    {
+      "type": "Radio Transceiver",
+      "componentGroup": "",
+      "manufacturer": "Generic",
+      "model": "Generic Antenna",
+      "description": "Indoor antenna",
+      "inventory": "N/A",
+      "qty": 298,
+      "qtyType": null,
+      "shared": false,
+      "numberOfOtherOperators": 1
+    },
+    {
+      "type": "Cable",
+      "componentGroup": "",
+      "manufacturer": "Generic",
+      "model": "Generic Coax",
+      "description": "Coaxial cable",
+      "inventory": "N/A",
+      "qty": 17459.62,
+      "qtyType": "feet",
+      "shared": false,
+      "numberOfOtherOperators": 1
+    },
+    {
+      "type": "Splitter",
+      "componentGroup": "",
+      "manufacturer": "Generic",
+      "model": "Generic Splitter",
+      "description": "Signal splitter",
+      "inventory": "N/A",
+      "qty": 265,
+      "qtyType": null,
+      "shared": true,
+      "numberOfOtherOperators": 3
+    },
+    {
+      "type": "Jumper",
+      "componentGroup": "",
+      "manufacturer": "Generic",
+      "model": "Generic Jumper",
+      "description": "Jumper cable",
+      "inventory": "N/A",
+      "qty": 260,
+      "qtyType": null,
+      "shared": false,
+      "numberOfOtherOperators": 1
+    },
+    {
+      "type": "Connector",
+      "componentGroup": "",
+      "manufacturer": "Generic",
+      "model": "RJ-45",
+      "description": "RJ-45 connector",
+      "inventory": "N/A",
+      "qty": 788,
+      "qtyType": null,
+      "shared": true,
+      "numberOfOtherOperators": 2
+    },
+    {
+      "type": "Network Equipment",
+      "componentGroup": "",
+      "manufacturer": "Generic",
+      "model": "iBiU / POI",
+      "description": "Interface BiU or Point of Interface",
+      "inventory": "N/A",
+      "qty": 6,
+      "qtyType": null,
+      "shared": false,
+      "numberOfOtherOperators": 1
+    }
+  ],
+  "installation": {
+    "venueType": "healthcare",
+    "solutionType": "das",
+    "totalCoverageArea": 639863,
+    "numberOfFloors": 17,
+    "numberOfBuildings": 7
+  }
+}
